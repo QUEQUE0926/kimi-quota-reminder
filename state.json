@@ -2,10 +2,10 @@
   "schema": 2,
   "platforms": {
     "kimi": {
-      "five_h_anchor": "2026-12-12T17:00:18.476Z",
+      "five_h_anchor": "2026-12-12T22:00:18.476Z",
       "five_h_used": 9,
       "five_h_limit": 100,
-      "five_h_exhausted": true,
+      "five_h_exhausted": false,
       "weekly_next": "2026-12-19T14:00:18.476Z",
       "weekly_used": 33,
       "weekly_limit": 100,
@@ -15,7 +15,7 @@
       "monthly_signal_at": null,
       "last_sync": "2026-12-12T16:16:02.623Z",
       "weekly_alert": 0,
-      "five_h_alert": 100
+      "five_h_alert": 0
     },
     "codex": {
       "five_h_anchor": null,
