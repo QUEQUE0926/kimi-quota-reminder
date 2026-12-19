@@ -18,13 +18,13 @@
       "five_h_alert": 0
     },
     "codex": {
-      "five_h_anchor": "2026-12-19T19:24:13.538Z",
-      "five_h_exhausted": false,
+      "five_h_anchor": "2026-12-19T18:59:43.000Z",
+      "five_h_exhausted": true,
       "last_activity_at": "2026-12-19T17:32:54.356Z",
       "weekly_next": "2026-12-23T22:00:31.000Z",
       "weekly_exhausted": false,
       "weekly_alert": 50,
-      "five_h_alert": 50
+      "five_h_alert": 100
     },
     "workbuddy": {
       "monthly_anchor": "2026-09-30T16:00:00.000Z",
