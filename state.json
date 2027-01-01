@@ -18,9 +18,9 @@
       "five_h_alert": 0
     },
     "codex": {
-      "five_h_anchor": null,
+      "five_h_anchor": "2027-01-02T03:46:28.169Z",
       "five_h_exhausted": false,
-      "last_activity_at": "2027-01-01T16:06:19.371Z",
+      "last_activity_at": "2027-01-01T22:46:28.169Z",
       "weekly_next": "2027-01-08T16:06:15.000Z",
       "weekly_exhausted": false,
       "weekly_alert": 50,
